@@ -1,12 +1,10 @@
 # TP 1 · Réponses
 
-Binôme :
-
 ## Question 1
 config c'est le projet, donc les reglages et les urls du site. reservations c'est une appli dedans avec le code metier (vues, catalogue, templates), un projet peut en avoir plusieurs
 
 ## Question 2
-/etat/ marche encore car la route importe direct la vue. Par contre les templates sont plus trouvé, on a une erreur TemplateDoesNotExist (500)
+/etat/ marche encore car la route importe direct la vue, par contre les templates sont plus trouvé, on a une erreur TemplateDoesNotExist (500)
 
 ## Question 3
 On peut pas oublier le cas d'erreur, avec None ca planterai plus loin et on saurait pas trop pourquoi. La on fait juste un try/except

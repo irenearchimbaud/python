@@ -1,7 +1,5 @@
 # TP 2 · Réponses
 
-Binôme :
-
 ## Question 1
 Sans makemigrations django crée pas de migration, donc la base change pas et ca plante des qu'on utilise le nouveau champ (no such column). Si on oublie juste migrate c'est pareil, le fichier existe mais il est pas appliqué
 
@@ -15,10 +13,10 @@ Juste api_liste et api_detail, a cause de asdict. Les autres passent par les fon
 10 requetes : 1 pour la liste et 1 par materiel pour aller chercher sa categorie (9). C'est le probleme N+1
 
 ## Question 5
-Quand on parcourt le resultat (la boucle for du template ou de l'api), pas a l'appel de filtrer() car un QuerySet est paresseux
+Quand on parcourt le resultat (la boucle for du template ou de l'api), pas a l'appel de filtrer() car un QuerySet est paresseu
 
 ## Question 6
-La vue c'est pas le seul moyen d'ecrire dans la base, y'a aussi l'admin, le shell, les commandes... La base elle bloque dans tout les cas
+La vue c'est pas le seul moyen d'ecrire dans la base, ya aussi l'admin, le shell, les commandes... La base elle bloque dans tout les cas
 
 ## Question 7
 Un CheckConstraint regarde qu'une seule ligne a la fois, la faut comparer avec les autres reservations
